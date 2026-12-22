@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "potatomod",
+  "version": "1.0.0",
+  "name": "PotatoMod",
+  "description": "Terminal and lever boxes, class callout titles and a teammate POV window.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.potatomod.PotatoMod"] },
+  "depends": { "minecraft": "~26.3", "fabricloader": ">=0.19.5", "fabric-api": "*" }
+}
